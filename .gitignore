@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.egg-info/
+.pytest_cache/
+artifacts/
+config.local.yaml
+*.pt
+*.pth
+*.npy
+*.npz
+*.csv
+*.csv.gz
+*.log
